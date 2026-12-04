@@ -1,13 +1,13 @@
 ﻿<h1 align="center">Truong Van Tinh — TVT Studio</h1>
-<h3 align="center">Senior Full-Stack .NET 10 / Python FastAPI &amp; Applied AI Architect | 39/39 Full-Stack Monorepos (100% Master Interactive · 33 Three.js 3D) · 42 Live Web Apps · 12 Free Pro Tools v3.0 · 6,226 Core / 6,396 Total Automated Tests</h3>
+<h3 align="center">Senior Full-Stack .NET 10 / Python FastAPI &amp; Applied AI Architect | 39/39 Full-Stack Monorepos (100% v3.0–v7.0 · 39/39 OpenAPI 3.1.0 &amp; Docker · 33 Three.js 3D) · 42 Live Web Apps · 15 Free Pro Tools v4.0 · 6,596 Core / 6,766 Total Automated Tests</h3>
 
 <p align="center">
-  <a href="https://tvt987.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Hyperion%20v14.0%20(59kB)-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Interactive Portfolio" /></a>
-  <a href="https://tvt987.github.io/tvt-studio/" target="_blank"><img src="https://img.shields.io/badge/TVT%20Studio%20v12.0-Showreel%20%2B%2039%20Apps-ff4d00?style=for-the-badge&logo=vercel&logoColor=white" alt="TVT Studio Storefront" /></a>
-  <a href="https://tvt987.github.io/aegis-pqc-vault/" target="_blank"><img src="https://img.shields.io/badge/Aegis%20PQC%20v3.0-FIPS%20203%2F204%20%2B%20QUIC-1d4ed8?style=for-the-badge&logo=dotnet&logoColor=white" alt="Aegis PQC Vault" /></a>
-  <a href="https://tvt987.github.io/stratos-ebpf-mesh/" target="_blank"><img src="https://img.shields.io/badge/Stratos%20eBPF%20v3.0-XDP%2014ns%20%2B%20Maglev-65a30d?style=for-the-badge&logo=linux&logoColor=white" alt="Stratos eBPF Mesh" /></a>
-  <a href="https://tvt987.github.io/carbon-trace-esg/" target="_blank"><img src="https://img.shields.io/badge/CarbonTrace%20v3.0-EU%20CBAM%202026%20%2B%20DPP-065f46?style=for-the-badge&logo=dotnet&logoColor=white" alt="CarbonTrace ESG" /></a>
-  <a href="https://tvt987.github.io/synth-chip-silicon/" target="_blank"><img src="https://img.shields.io/badge/SynthChip%20v3.0-3nm%20CoWoS%20%2B%20EUV-7c3aed?style=for-the-badge&logo=fastapi&logoColor=white" alt="SynthChip Silicon" /></a>
+  <a href="https://tvt987.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Hyperion%20v15.0%20(70kB)-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Interactive Portfolio" /></a>
+  <a href="https://tvt987.github.io/tvt-studio/" target="_blank"><img src="https://img.shields.io/badge/TVT%20Studio%20v13.0-Showreel%20%2B%2039%20Apps-ff4d00?style=for-the-badge&logo=vercel&logoColor=white" alt="TVT Studio Storefront" /></a>
+  <a href="https://tvt987.github.io/tvt-tools/" target="_blank"><img src="https://img.shields.io/badge/TVT%20Pro%20Tools%20v4.0-15%20Free%20Engines-0891b2?style=for-the-badge&logo=typescript&logoColor=white" alt="TVT Pro Tools v4.0" /></a>
+  <a href="https://tvt987.github.io/chronicle-durable-engine/" target="_blank"><img src="https://img.shields.io/badge/Chronicle%20v3.0-PG17%20WASM%20%2B%20Fencing-1d4ed8?style=for-the-badge&logo=dotnet&logoColor=white" alt="Chronicle Durable Engine" /></a>
+  <a href="https://tvt987.github.io/sentinel-agent-firewall/" target="_blank"><img src="https://img.shields.io/badge/Sentinel%20v3.0-OWASP%20%2B%20Policy%20DSL-059669?style=for-the-badge&logo=fastapi&logoColor=white" alt="Sentinel Agent Firewall" /></a>
+  <a href="https://tvt987.github.io/tensor-roofline-studio/" target="_blank"><img src="https://img.shields.io/badge/Tensor%20Roofline%20v3.0-DistServe%20%2B%20NVFP4-7c3aed?style=for-the-badge&logo=fastapi&logoColor=white" alt="Tensor Roofline Studio" /></a>
   <a href="mailto:tinhkun102@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -32,13 +32,13 @@ Every Wave 7 flagship underwent **3 full continuous engineering rounds (`v1.0 Co
 
 ---
 
-### Wave 6 — 2026 Runtime Infrastructure & GPU Serving Flagships
+### Wave 6 — 2026 Runtime Infrastructure & GPU Serving Flagships (`v3.0` Masterpieces · `371` Verified CI Tests · OpenAPI 3.1.0 · Docker · 9 ADRs)
 
-| Frontier Monorepo | Live Production Studio | Backend & Verified Tests | Frontier Systems Proof |
+| Frontier Monorepo (`v3.0`) | Live Production Studio | Backend & Verified Tests | Frontier Systems Proof |
 | :--- | :--- | :--- | :--- |
-| **[Chronicle Durable Engine v1.0](https://github.com/tvt987/chronicle-durable-engine)** | **[Live PG17 WASM + 3D DAG](https://tvt987.github.io/chronicle-durable-engine/)** | **`.NET 10 Native-AOT`** · **`26`** | **Real PostgreSQL 17 compiled to WebAssembly (`@electric-sql/pglite`)** running live SQL & `EXPLAIN ANALYZE` in-browser + `.NET 10` Durable Saga Kernel (`SIGKILL` crash-replay `0` double-debits, LIFO Saga unwind, Outbox, SHA-256 event log, `HybridCache` Shield). |
-| **[Sentinel Agent Firewall v1.0](https://github.com/tvt987/sentinel-agent-firewall)** | **[Live 5-Gate 3D Perimeter](https://tvt987.github.io/sentinel-agent-firewall/)** | **`FastAPI`** · **`20`** | **OWASP LLM01:2026 & Agentic Top 10 (`ASI01–ASI10`) Runtime Firewall**: 3D 5-Gate Zero-Trust Perimeter, Unicode normalizer, recursive Base64 decoder, PII vault, cryptographic nonce envelope, **MCP SHA-256 Pinning** anti-rug-pull & **Action-Bound HITL**. |
-| **[Tensor Roofline Studio v1.0](https://github.com/tvt987/tensor-roofline-studio)** | **[Live 3D HBM & Roofline](https://tvt987.github.io/tensor-roofline-studio/)** | **`FastAPI`** · **`15`** | **Deterministic GPU Inference Physics & LLM FinOps** (`RTX 4090→B200` × `Qwen-3 32B→DeepSeek-R1 671B MoE`): 3D 128-Block HBM Matrix (`vLLM PagedAttention + CoW` vs `62%` waste), Log-Log Roofline, Speculative Decoding & 1-click `vllm serve` + K8s YAML. |
+| **[Chronicle Durable Engine v3.0](https://github.com/tvt987/chronicle-durable-engine)** | **[Live PG17 WASM + Fencing](https://tvt987.github.io/chronicle-durable-engine/)** | **`.NET 10 Native-AOT`** · **`118`** (`68` xUnit + `50` Vitest) | **Real PostgreSQL 17 WASM (`@electric-sql/pglite`)** + `.NET 10` Durable Saga Kernel (`76.0 kB` entry): **64-Slot Hashed Timer Wheel** (`SKIP`/`FIRE_ONCE`/`CATCH_UP`), **Monotonic Epoch Fencing Guard** rejecting zombie split-brain (`HTTP 409 STALE_FENCING_TOKEN`), LIFO Saga unwind, OpenAPI 3.1.0 & 3 ADRs. |
+| **[Sentinel Agent Firewall v3.0](https://github.com/tvt987/sentinel-agent-firewall)** | **[Live 5-Gate 3D Perimeter](https://tvt987.github.io/sentinel-agent-firewall/)** | **`FastAPI`** · **`122`** (`64` pytest + `58` Vitest) | **OWASP LLM01:2026 & ASI01–10 Runtime Firewall (`83.9 kB` entry)**: 3D 5-Gate Zero-Trust Perimeter, **6-Channel Canary Honey-Token DLP**, **EU AI Act Art. 15 / NIST AI RMF 2.0** Radar, **Zero-Trust Policy DSL + SQL Read-Only AST Guard**, MCP SHA-256 Pinning, OpenAPI 3.1.0 & 3 ADRs. |
+| **[Tensor Roofline Studio v3.0](https://github.com/tvt987/tensor-roofline-studio)** | **[Live 3D HBM & DistServe](https://tvt987.github.io/tensor-roofline-studio/)** | **`FastAPI`** · **`131`** (`70` pytest + `61` Vitest) | **Deterministic GPU Inference Physics & LLM FinOps (`51.9 kB` entry)**: 3D 128-Block HBM PagedAttention, **DistServe/Splitwise Prefill-Decode** over NVLink 5 (`-45% to -65%` P99 TPOT), **Pollaczek-Khinchine M/G/1 Queue SLA**, **Blackwell NVFP4 (`9,000 TFLOPS`)**, `vllm serve` + K8s YAML, OpenAPI 3.1.0 & 3 ADRs. |
 
 ---
 
@@ -60,11 +60,11 @@ Every Wave 7 flagship underwent **3 full continuous engineering rounds (`v1.0 Co
 
 ---
 
-### Core Hubs: Commercial Storefront, Portfolio Command Center & 12 Local-First Pro Tools
+### Core Hubs: Commercial Storefront, Portfolio Command Center & 15 Local-First Pro Tools
 
-- **[Hyperion Atelier v14.0](https://tvt987.github.io/)** (`24/24` CI · `59.65 kB` lazy entry): Global Freelance Portfolio featuring `Live UI <-> API Proof`, Swiss Light Paper Monograph, all **41 Showcase Apps / 42 Live Production Web Apps** (`6,226` core live CI / `6,396` total GitHub tests), 3 CV PDFs, Local Hybrid RAG AI Twin & JD Fit Matcher.
-- **[TVT Studio v12.0](https://tvt987.github.io/tvt-studio/)** (`62/62` CI · `87.8 kB` lazy entry): **39-System Commercial Storefront** (`33` Three.js 3D apps across Waves 1–7) with 28s Showreel, Architectural Tech-Stack Filter, Agency ROI Comparator, Supabase Cloud CMS (auto-merged with bundled releases), 6-Table RLS & MBBank SePay Auto-Pay.
-- **[TVT Pro Tools v3.0](https://tvt987.github.io/tvt-tools/)** (`107/107` CI · `47.52 kB` lazy entry): **60fps Drag-and-Wire SQL ERD Optimizer, OWASP API Attack Probe Radar** + **12 Free 100% Client-Side Dev/Business Engines**.
+- **[Hyperion Atelier v15.0](https://tvt987.github.io/)** (`29/29` CI · `69.62 kB` lazy entry): Global Freelance Portfolio featuring **Instant Search & Stack/Wave Gallery Filter** (`All 41`, `Wave 7 Frontier v3.0`, `Wave 6 Runtime v3.0`, `.NET 10 (24)`, `FastAPI (15)`, `3D WebGL (33)`), **Live Ecosystem Audit Proof Banner** (`39/39` OpenAPI 3.1.0 & Docker, `0` SAST, `15` Free Pro Tools v4.0), `Live UI <-> API Proof`, Swiss Light Paper Monograph, all **41 Showcase Apps / 42 Live Production Web Apps** (`6,596` core live CI / `6,766` total GitHub tests), 3 CV PDFs, Local Hybrid RAG AI Twin & JD Fit Matcher.
+- **[TVT Studio v13.0](https://tvt987.github.io/tvt-studio/)** (`63/63` CI · `87.80 kB` lazy entry): **39-System Commercial Storefront** (`100%` v3.0–v7.0 · `33` Three.js 3D apps across Waves 1–7) + **15 Free Pro Tools v4.0**, 28s Showreel, Architectural Tech-Stack Filter, Agency ROI Comparator, Supabase Cloud CMS, 6-Table RLS & MBBank SePay Auto-Pay.
+- **[TVT Pro Tools v4.0](https://tvt987.github.io/tvt-tools/)** (`161/161` CI · `52.23 kB` lazy entry): **15 Free 100% Client-Side Dev & Business Engines** — including v4.0 frontier tools **OWASP Prompt-Guard & MCP SHA-256 Lint**, **LLM GPU VRAM & vLLM FinOps Calc**, **EU CBAM 2026 Tariff & VN Export Calc**, 60fps Drag-and-Wire SQL ERD Optimizer, OWASP API Radar, VietQR & 2026 PIT.
 - **[Interactive Architecture Playbooks v3.2](https://tvt987.github.io/tvt-studio/#architecture)** (`36/36` CI): 6 Interactive ADRs (`ADR-01..06`).
 
 ---
