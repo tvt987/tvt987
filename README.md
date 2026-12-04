@@ -1,21 +1,31 @@
 ﻿<h1 align="center">Truong Van Tinh — TVT Studio</h1>
-<h3 align="center">Senior Full-Stack .NET 10 / Python FastAPI & Applied AI Architect | 26/26 Full-Stack Monorepos (100% Master Interactive · 20 Three.js 3D) · 30 Live Web Apps · 12 Free Pro Tools v3.0 · 5,043 Core / 5,213 Total Automated Tests</h3>
+<h3 align="center">Senior Full-Stack .NET 10 / Python FastAPI &amp; Applied AI Architect | 29/29 Full-Stack Monorepos (100% Master Interactive · 23 Three.js 3D) · 32 Live Web Apps · 12 Free Pro Tools v3.0 · 5,104 Core / 5,274 Total Automated Tests</h3>
 
 <p align="center">
-  <a href="https://tvt987.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Hyperion%20v12.0%20(59kB)-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Interactive Portfolio" /></a>
-  <a href="https://tvt987.github.io/tvt-studio/" target="_blank"><img src="https://img.shields.io/badge/TVT%20Studio%20v10.0-Showreel%20%2B%2026%20Apps-ff4d00?style=for-the-badge&logo=vercel&logoColor=white" alt="TVT Studio Storefront" /></a>
+  <a href="https://tvt987.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Hyperion%20v13.0%20(59kB)-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Interactive Portfolio" /></a>
+  <a href="https://tvt987.github.io/tvt-studio/" target="_blank"><img src="https://img.shields.io/badge/TVT%20Studio%20v11.0-Showreel%20%2B%2029%20Apps-ff4d00?style=for-the-badge&logo=vercel&logoColor=white" alt="TVT Studio Storefront" /></a>
+  <a href="https://tvt987.github.io/chronicle-durable-engine/" target="_blank"><img src="https://img.shields.io/badge/Chronicle-NET%2010%20AOT%20%2B%20PGlite%2017-d97706?style=for-the-badge&logo=postgresql&logoColor=white" alt="Chronicle Durable Engine" /></a>
+  <a href="https://tvt987.github.io/sentinel-agent-firewall/" target="_blank"><img src="https://img.shields.io/badge/Sentinel-OWASP%20LLM01%20%2B%20MCP%20Pin-0891b2?style=for-the-badge&logo=fastapi&logoColor=white" alt="Sentinel Agent Firewall" /></a>
+  <a href="https://tvt987.github.io/tensor-roofline-studio/" target="_blank"><img src="https://img.shields.io/badge/Tensor%20Roofline-3D%20HBM%20%2B%20vLLM-ff5500?style=for-the-badge&logo=nvidia&logoColor=white" alt="Tensor Roofline Studio" /></a>
   <a href="https://tvt987.github.io/tvt-tools/" target="_blank"><img src="https://img.shields.io/badge/TVT%20Pro%20Tools%20v3.0-60fps%20ERD%20%2B%20OWASP-f59e0b?style=for-the-badge&logo=vite&logoColor=white" alt="TVT Pro Tools" /></a>
-  <a href="https://tvt987.github.io/velox-ev-motors/" target="_blank"><img src="https://img.shields.io/badge/Velox%20EV%20v7.0-3D%20Test%20Drive%20%2B%20Ghost-2563eb?style=for-the-badge&logo=dotnet&logoColor=white" alt="Velox EV Motors" /></a>
-  <a href="https://tvt987.github.io/aeroforge-digital-twin/" target="_blank"><img src="https://img.shields.io/badge/AeroForge%20v5.0-3D%20Factory%20%2B%20A*%20AGV-0284c7?style=for-the-badge&logo=dotnet&logoColor=white" alt="AeroForge 3D Twin" /></a>
-  <a href="https://tvt987.github.io/helios-quant-terminal/" target="_blank"><img src="https://img.shields.io/badge/Helios%20v5.0-Bookmap%20%2B%20Bot%20Battle-0d9488?style=for-the-badge&logo=fastapi&logoColor=white" alt="Helios Quant" /></a>
   <a href="mailto:tinhkun102@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-### 26 / 26 Full-Stack Production Monorepos — 100% Master Interactive (`v4.0–v7.0` · `20` Three.js 3D + `6` GPU/GLSL · `18` `.NET 10` + `8` `FastAPI`)
+### Wave 6 — 2026 Frontier Infrastructure, Agent Security & GPU Serving Flagships (NEW)
 
-Every single repository ships a **locally compiled & tested backend** (`dotnet test` with `TreatWarningsAsErrors=true` or `pytest`, **1,100+ backend integration tests** green), **26/26 valid `docker-compose.yml` + `Dockerfile`**, **26/26 valid OpenAPI 3.1.0 specs**, **52+ Architecture Decision Records**, **code-split `React.lazy` bundles (`38–137 kB` initial entry)**, **bespoke domain-specific Daylight & Dark design systems** (zero template sameness), **Strict CSP**, **0 SAST vulnerabilities**, and **0-error Playwright E2E at `1440px` & `390px`**.
+| Frontier 2026 Monorepo | Live Production Studio | Backend & Verified Tests | Frontier Systems Proof |
+| :--- | :--- | :--- | :--- |
+| **[Chronicle Durable Engine v1.0](https://github.com/tvt987/chronicle-durable-engine)** | **[Live PG17 WASM + 3D DAG](https://tvt987.github.io/chronicle-durable-engine/)** | **`.NET 10 Native-AOT`** · **`26`** (`18` xUnit + `8` Vitest) | **Real PostgreSQL 17 compiled to WebAssembly (`@electric-sql/pglite`)** running live SQL & `EXPLAIN ANALYZE` in-browser, paired with a `.NET 10` Durable Saga Kernel (`SIGKILL` mid-flight crash-replay with `0` duplicate debits, LIFO Saga compensation, Transactional Outbox, SHA-256 hash-chained event log & `HybridCache` Stampede Shield). |
+| **[Sentinel Agent Firewall v1.0](https://github.com/tvt987/sentinel-agent-firewall)** | **[Live 5-Gate 3D Perimeter](https://tvt987.github.io/sentinel-agent-firewall/)** | **`Python 3.12 FastAPI`** · **`20`** (`12` pytest + `8` Vitest) | **OWASP LLM01:2026 & Agentic Top 10 (`ASI01–ASI10`) Runtime Firewall**: 3D 5-Gate Zero-Trust Perimeter, Unicode zero-width normalizer, recursive Base64 obfuscation decoder, PII/secret vault, cryptographic nonce context-boundary envelope, **MCP Tool Manifest SHA-256 Pinning** anti-rug-pull & **Action-Bound HITL** blocking TOCTOU mutation. |
+| **[Tensor Roofline Studio v1.0](https://github.com/tvt987/tensor-roofline-studio)** | **[Live 3D HBM & Roofline](https://tvt987.github.io/tensor-roofline-studio/)** | **`Python 3.12 FastAPI`** · **`15`** (`7` pytest + `8` Vitest) | **Deterministic GPU Inference Physics & LLM FinOps Planner** (`RTX 4090→B200` × `Qwen-3 32B→DeepSeek-R1 671B MoE`): 3D 128-Block HBM Matrix comparing **vLLM PagedAttention + CoW prefix sharing** vs `62%` contiguous waste, Log-Log GPU Roofline (`Prefill` vs `Decode`), Speculative Decoding `E[accepted]`, FP8 KV-cache & 1-click `vllm serve` + K8s GPU YAML. |
+
+---
+
+### 29 / 29 Full-Stack Production Monorepos — 100% Master Interactive (`23` Three.js 3D + `6` GPU/GLSL · `19` `.NET 10` + `10` `FastAPI`)
+
+Every single repository ships a **locally compiled & tested backend** (`dotnet test` or `pytest`, **1,140+ backend tests** green), **26/26 OpenAPI 3.1.0 audited specs**, **multi-stage Docker & Compose**, **55+ Architecture Decision Records**, **code-split bundles**, **bespoke domain-specific Daylight & Dark design systems**, **0 SAST vulnerabilities**, and **0-error Playwright E2E at `1440px` & `390px`**.
 
 #### Top-10 Flagship Masterworks (Live Measured HTTP Latency `1.26–1.95 ms P50`)
 
@@ -57,9 +67,9 @@ Every single repository ships a **locally compiled & tested backend** (`dotnet t
 
 ### Core Hubs: Commercial Storefront, Portfolio Command Center & 12 Local-First Pro Tools
 
-- **[TVT Studio v10.0](https://tvt987.github.io/tvt-studio/)** (`62/62` CI · `87.80 kB` lazy entry): 26-System Commercial Storefront (`100%` Master Interactive `v4.0–v7.0` · `20` Three.js 3D apps) with embedded **28s Veo 3.1 + 3D Flagship Showreel (`48kHz`)**, Architectural Tech-Stack Filter Bar (`.NET 10 / FastAPI / Three.js 3D / AI-RAG-MCP`), Agency-vs-TVT Studio ROI Comparator, Executive Admin Analytics, Live Supabase Cloud CMS (`26/26` synced), 6-Table RLS & Live 1–3s MBBank ↔ SePay Auto-Pay.
+- **[TVT Studio v11.0](https://tvt987.github.io/tvt-studio/)** (`62/62` CI · lazy-split): **29-System Commercial Storefront** (`100%` Master Interactive · `23` Three.js 3D apps including Wave 6 Chronicle, Sentinel & Tensor Roofline) with embedded **28s Veo 3.1 + 3D Flagship Showreel**, Architectural Tech-Stack Filter Bar (`.NET 10 / FastAPI / Three.js 3D / AI-RAG-MCP`), Agency-vs-TVT Studio ROI Comparator, Executive Admin Analytics, Supabase Cloud CMS, 6-Table RLS & Live 1–3s MBBank ↔ SePay Auto-Pay.
 - **[TVT Pro Tools v3.0](https://tvt987.github.io/tvt-tools/)** (`107/107` CI · `47.52 kB` lazy entry): **60fps Interactive Drag-and-Wire SQL ERD Index Optimizer & Live OWASP API Attack Probe Radar (`100/100` Auto-Harden)** + **12 Free 100% Client-Side Engines** (OpenAPI 3.1 Security Linter, Shareable URL State, `VietQR CRC16`, `VN Gross↔Net Law 109/2025`, `A4 Invoice`, `B2B Deel/Wise Margin`, `JSON→C# 10/TS/Pydantic`, `WebCrypto JWT`, `Regex ReDoS`, `SQL ERD`, `OKLCH AAA`).
-- **[Hyperion Atelier v12.0](https://tvt987.github.io/)** (`24/24` CI · `59.63 kB` lazy entry): Global Freelance Portfolio featuring interactive **`Live UI ↔ API Proof`** Hero Switcher (8 live-measured `.NET 10`/`FastAPI` latencies `1.26–1.95 ms P50`), Swiss Light Paper Monograph, all 28 Showcase Apps (`5,043` core live CI / `5,213` total GitHub tests), Direct Hero Contact + 3 Updated `2026-11-28` CV PDFs, Built-in Local Hybrid RAG AI Twin & JD Fit Matcher.
+- **[Hyperion Atelier v13.0](https://tvt987.github.io/)** (`24/24` CI · `59.65 kB` lazy entry): Global Freelance Portfolio featuring interactive **`Live UI ↔ API Proof`** Hero Switcher (8 live-measured `.NET 10`/`FastAPI` latencies `1.26–1.95 ms P50`), Swiss Light Paper Monograph, all **31 Showcase Apps / 32 Live Production Web Apps** (`5,104` core live CI / `5,274` total GitHub tests), Direct Hero Contact + 3 CV PDFs, Built-in Local Hybrid RAG AI Twin & JD Fit Matcher.
 - **[Interactive Architecture Playbooks v3.2](https://tvt987.github.io/tvt-studio/#architecture)** (`36/36` CI): 6 Interactive ADRs (`ADR-01..06`) covering 5K RPS Concurrency, Hybrid RAG, Zero-Trust VietQR/RLS, Sub-Second Voice AI & Global B2B Delivery.
 
 ---
